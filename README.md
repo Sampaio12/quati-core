@@ -1,4 +1,4 @@
-# Quati Core 🦡
+# VOID Core 🦡
 
 > **A local autonomous agent core — memory, planning, human authorization, HMAC audit, fail-closed execution.**
 
@@ -8,11 +8,11 @@
 
 **Created by Marcelo Sampaio ([@Sampaio12](https://github.com/Sampaio12))**
 
-Quati Core is the heart of an autonomous agent that runs **entirely on your machine**: it remembers facts, turns goals into inspectable plans, and executes them — but only with a human's approval, only inside a sandbox, and with every step recorded in a cryptographic audit chain.
+VOID Core is the heart of an autonomous agent that runs **entirely on your machine**: it remembers facts, turns goals into inspectable plans, and executes them — but only with a human's approval, only inside a sandbox, and with every step recorded in a cryptographic audit chain.
 
 The core idea, in one line: **the AI proposes, a human approves, everything is audited.**
 
-## Why Quati Core is different
+## Why VOID Core is different
 
 - **Local-first, offline by default** — Python standard library only. No cloud, no API key, nothing leaves your machine.
 - **Fail-closed** — if authorization, policy or audit verification fails, nothing executes.
